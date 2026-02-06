@@ -1,0 +1,84 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* MAIN CONTAINER */
+.container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  position: relative;
+  overflow: hidden;
+}
+
+/* QUESTION TEXT */
+.question {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 3rem;
+  text-align: center;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+/* BUTTONS FULLSCREEN LAYER */
+.buttons-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* COMMON BUTTON STYLE */
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* YES BUTTON */
+.yes {
+  position: absolute;
+  top: 55%;
+  left: 45%;
+  background-color: #ff4d6d;
+  color: white;
+}
+
+/* NO BUTTON */
+.no {
+  position: absolute;
+  top: 55%;
+  left: 55%;
+  background-color: white;
+  color: #ff4d6d;
+  transition: transform 0.15s ease-out;
+}
+
+/* RESULT SCREEN */
+.result {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.gif {
+  width: 260px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+}
